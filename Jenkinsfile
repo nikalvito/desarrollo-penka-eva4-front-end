@@ -21,7 +21,7 @@ pipeline {
         }
         stage('Instalar dependencias') {
             steps {
-                sh 'npm ci'
+                sh 'npm install'
             }
         }
         stage('Pruebas') {
