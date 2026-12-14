@@ -53,14 +53,14 @@ pipeline {
                 sh 'npm run build'
             }
         }
-       stage('Desplegar') {
+        stage('Desplegar') {
             steps {
                 sh '''
                     export APP_HOSTS=$(aws ec2 describe-instances \
                       --region "$AWS_REGION" \
                       --filters "Name=tag:aws:autoscaling:groupName,Values=$ASG_NAME" "Name=instance-state-name,Values=running" \
                       --query "Reservations[*].Instances[*].PrivateIpAddress" \
-                      --output text | tr '\n' ' ' | xargs)
+                      --output text | xargs)
 
                     if [ -z "$APP_HOSTS" ]; then
                       echo "ERROR: No se encontraron instancias activas en $ASG_NAME"
@@ -80,3 +80,5 @@ pipeline {
                 '''
             }
         }
+    }
+}
