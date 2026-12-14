@@ -73,7 +73,7 @@ export default function Catalogo({ restaurante, cartas, categorias, platos, sesi
             className="logo-img"
             onError={(e) => { e.currentTarget.src = '/img/logo_empresa_comodin.png'; }}
           />
-          <Link to="/carrito" className="btn-primary">Ver Productos Seleccionados</Link>
+          <Link to="/carrito" className="btn-primary">Ver matias pizarro eri entero weko</Link>
         </div>
         <div className="resto-info">
           <h1>{restaurante.nombre}</h1>
