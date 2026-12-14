@@ -36,7 +36,7 @@ export default function Navbar({ sesion, totalItems, onLogout, restaurantes, res
         <nav className="nav-links">
           <Link to="/" className={activo('/')}>Carta</Link>
           <Link to="/carrito" className={activo('/carrito')}>
-            Productos Seleccionados {totalItems > 0 && <span className="badge">{totalItems}</span>}
+            matias pizarro eri entero weko {totalItems > 0 && <span className="badge">{totalItems}</span>}
           </Link>
           {sesion?.rol === 'admin' && (
             <Link to="/admin" className={activo('/admin')}>Panel Admin</Link>
